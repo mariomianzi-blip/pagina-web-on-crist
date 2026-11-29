@@ -79,7 +79,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Tamanho',
     compatibilityLabel: 'Compatibilidade',
     pendingReleaseValue: 'Em breve',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Política de Privacidade',
     contact: 'Contato',
     privacyTitle: 'Política de Privacidade',
@@ -120,7 +120,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'File Size',
     compatibilityLabel: 'Compatibility',
     pendingReleaseValue: 'Pending release',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Privacy Policy',
     contact: 'Contact',
     privacyTitle: 'Privacy Policy',
@@ -162,7 +162,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Tamaño',
     compatibilityLabel: 'Compatibilidad',
     pendingReleaseValue: 'Próximamente',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Política de Privacidad',
     contact: 'Contacto',
     privacyTitle: 'Política de Privacidad',
@@ -204,7 +204,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Taille',
     compatibilityLabel: 'Compatibilité',
     pendingReleaseValue: 'Bientôt disponible',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Confidentialité',
     contact: 'Contact',
     privacyTitle: 'Politique de Confidentialité',
@@ -246,7 +246,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Dateigröße',
     compatibilityLabel: 'Kompatibilität',
     pendingReleaseValue: 'Demnächst',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Datenschutz',
     contact: 'Kontakt',
     privacyTitle: 'Datenschutzerklärung',
@@ -288,7 +288,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Dimensione',
     compatibilityLabel: 'Compatibilità',
     pendingReleaseValue: 'In arrivo',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Privacy Policy',
     contact: 'Contatti',
     privacyTitle: 'Informativa sulla Privacy',
@@ -330,7 +330,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Bestandsgrootte',
     compatibilityLabel: 'Compatibiliteit',
     pendingReleaseValue: 'Binnenkort',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Privacybeleid',
     contact: 'Contact',
     privacyTitle: 'Privacybeleid',
@@ -372,7 +372,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Rozmiar',
     compatibilityLabel: 'Zgodność',
     pendingReleaseValue: 'Wkrótce',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Polityka prywatności',
     contact: 'Kontakt',
     privacyTitle: 'Polityka prywatności',
@@ -414,7 +414,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Dimensiune',
     compatibilityLabel: 'Compatibilitate',
     pendingReleaseValue: 'În curând',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Confidențialitate',
     contact: 'Contact',
     privacyTitle: 'Politica de Confidențialitate',
@@ -456,7 +456,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Размер',
     compatibilityLabel: 'Совместимость',
     pendingReleaseValue: 'Скоро выйдет',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Конфиденциальность',
     contact: 'Контакты',
     privacyTitle: 'Политика конфиденциальности',
@@ -498,7 +498,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Розмір',
     compatibilityLabel: 'Сумісність',
     pendingReleaseValue: 'Незабаром',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Конфіденційність',
     contact: 'Контакти',
     privacyTitle: 'Політика конфіденційності',
@@ -540,7 +540,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Μέγεθος',
     compatibilityLabel: 'Συμβατότητα',
     pendingReleaseValue: 'Σύντομα διαθέσιμο',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Απόρρητο',
     contact: 'Επικοινωνία',
     privacyTitle: 'Πολιτική Απορρήτου',
@@ -582,7 +582,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Dosya Boyutu',
     compatibilityLabel: 'Uyumluluk',
     pendingReleaseValue: 'Yakında',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Gizlilik Politikası',
     contact: 'İletişim',
     privacyTitle: 'Gizlilik Politikası',
@@ -623,7 +623,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'الحجم',
     compatibilityLabel: 'التوافق',
     pendingReleaseValue: 'قريباً',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'سياسة الخصوصية',
     contact: 'اتصل بنا',
     privacyTitle: 'سياسة الخصوصية',
@@ -665,7 +665,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Ukubwa',
     compatibilityLabel: 'Upatanifu',
     pendingReleaseValue: 'Inakuja hivi karibuni',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Sera ya Faragha',
     contact: 'Wasiliana',
     privacyTitle: 'Sera ya Faragha',
@@ -707,7 +707,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'फ़ाइल आकार',
     compatibilityLabel: 'संगतता',
     pendingReleaseValue: 'जल्द आ रहा है',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'गोपनीयता नीति',
     contact: 'संपर्क करें',
     privacyTitle: 'गोपनीयता नीति',
@@ -749,7 +749,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Ukuran File',
     compatibilityLabel: 'Kompatibilitas',
     pendingReleaseValue: 'Segera hadir',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Kebijakan Privasi',
     contact: 'Kontak',
     privacyTitle: 'Kebijakan Privasi',
@@ -791,7 +791,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Laki ng File',
     compatibilityLabel: 'Compatibility',
     pendingReleaseValue: 'Malapit na',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Patakaran sa Privacy',
     contact: 'Makipag-ugnayan',
     privacyTitle: 'Patakaran sa Privacy',
@@ -832,7 +832,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: '文件大小',
     compatibilityLabel: '系统兼容',
     pendingReleaseValue: '即将发布',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: '隐私政策',
     contact: '联系我们',
     privacyTitle: '隐私政策',
@@ -873,7 +873,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: '檔案大小',
     compatibilityLabel: '系統相容',
     pendingReleaseValue: '即將推出',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: '隱私權政策',
     contact: '聯絡我們',
     privacyTitle: '隱私權政策',
@@ -915,7 +915,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'ファイルサイズ',
     compatibilityLabel: '対応環境',
     pendingReleaseValue: '近日公開',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'プライバシーポリシー',
     contact: 'お問い合わせ',
     privacyTitle: 'プライバシーポリシー',
@@ -956,7 +956,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: '파일 크기',
     compatibilityLabel: '호환성',
     pendingReleaseValue: '출시 예정',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: '개인정보 처리방침',
     contact: '문의하기',
     privacyTitle: '개인정보 처리방침',
@@ -998,7 +998,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
     sizeLabel: 'Dung lượng',
     compatibilityLabel: 'Tương thích',
     pendingReleaseValue: 'Sắp ra mắt',
-    androidCompatibilityDefault: 'Android 8.0+ (API 26)',
+    androidCompatibilityDefault: 'Android 10–16',
     privacyPolicy: 'Chính sách bảo mật',
     contact: 'Liên hệ',
     privacyTitle: 'Chính sách bảo mật',
@@ -1025,9 +1025,9 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
 export const LANGUAGE_LIST: TranslationStrings[] = Object.values(TRANSLATIONS);
 
 export function resolveInitialLanguage(): LanguageCode {
-  if (typeof window === 'undefined') return 'pt';
+  if (typeof window === 'undefined') return 'en';
 
-  // 1. URL query override (?lang=es)
+  // 1. URL query override (?lang=pt)
   const params = new URLSearchParams(window.location.search);
   const queryLang = params.get('lang');
   if (queryLang && queryLang in TRANSLATIONS) {
@@ -1044,6 +1044,15 @@ export function resolveInitialLanguage(): LanguageCode {
     // Ignore storage access errors
   }
 
-  // 3. Default to Portuguese as requested
-  return 'pt';
+  // 3. Match browser language if supported, otherwise default to English
+  const browserLang = window.navigator.language || '';
+  if (browserLang in TRANSLATIONS) {
+    return browserLang as LanguageCode;
+  }
+  const baseLang = browserLang.split('-')[0];
+  if (baseLang && baseLang in TRANSLATIONS) {
+    return baseLang as LanguageCode;
+  }
+
+  return 'en';
 }
