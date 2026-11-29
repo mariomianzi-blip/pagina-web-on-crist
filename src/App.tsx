@@ -5,16 +5,18 @@
 
 import { useEffect, useState } from 'react';
 import { MotionConfig, motion } from 'motion/react';
-import { Download, AlertCircle, CheckCircle2 } from 'lucide-react';
+import { Download, AlertCircle, CheckCircle2, ExternalLink } from 'lucide-react';
 import { OncristLogo } from './components/OncristLogo';
 import { InfoModal, type ModalKind } from './components/InfoModal';
 import { LanguageSelector } from './components/LanguageSelector';
 import {
   ONCRIST_APK_DOWNLOAD_URL,
+  ONCRIST_APP_LINK,
   ONCRIST_APK_VERSION,
   ONCRIST_APK_FILE_SIZE,
   ONCRIST_ANDROID_COMPATIBILITY,
   hasConfiguredApkUrl,
+  isValidHttpUrl,
 } from './config/apkConfig';
 import {
   TRANSLATIONS,
@@ -29,6 +31,7 @@ export default function App() {
 
   const t = TRANSLATIONS[lang];
   const isApkAvailable = hasConfiguredApkUrl(ONCRIST_APK_DOWNLOAD_URL);
+  const hasAppLink = isValidHttpUrl(ONCRIST_APP_LINK);
   const displayVersion = ONCRIST_APK_VERSION || t.pendingReleaseValue;
   const displaySize = ONCRIST_APK_FILE_SIZE || t.pendingReleaseValue;
   const displayCompatibility = ONCRIST_ANDROID_COMPATIBILITY || t.androidCompatibilityDefault;
@@ -216,6 +219,22 @@ export default function App() {
             >
               {t.contact}
             </button>
+            {hasAppLink && (
+              <>
+                <span aria-hidden="true" className="text-neutral-300">
+                  ·
+                </span>
+                <a
+                  href={ONCRIST_APP_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 py-1 text-neutral-600 underline-offset-4 transition-colors hover:text-[#D61F26] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D61F26] whitespace-nowrap shrink-0"
+                >
+                  <span>ONCRIST App</span>
+                  <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
+                </a>
+              </>
+            )}
           </div>
         </footer>
 
