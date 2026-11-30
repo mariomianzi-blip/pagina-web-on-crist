@@ -78,7 +78,7 @@ export default function App() {
           >
             <OncristLogo size={30} />
             <span className="font-display text-base font-extrabold tracking-tight">
-              ONCRIST
+              ChristLives
             </span>
           </a>
 
@@ -103,7 +103,7 @@ export default function App() {
 
             {/* Application Name */}
             <h1 className="font-display text-[clamp(2.5rem,6vw,3.75rem)] font-extrabold tracking-tight text-neutral-950 leading-none">
-              ONCRIST
+              ChristLives
             </h1>
 
             {/* Official Tagline */}
@@ -240,7 +240,7 @@ export default function App() {
         {/* Quiet Minimal Footer */}
         <footer className="mx-auto w-full max-w-3xl px-6 pb-8 pt-4 text-center sm:px-10">
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-neutral-500">
-            <span>© {new Date().getFullYear()} ONCRIST</span>
+            <span>© {new Date().getFullYear()} ChristLives</span>
             <span aria-hidden="true" className="text-neutral-300">
               ·
             </span>

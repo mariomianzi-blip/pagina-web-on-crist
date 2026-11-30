@@ -20,7 +20,7 @@ export const ONCRIST_APK_FILENAME = 'ONCRIST.apk';
 
 export const ONCRIST_CONTACT_EMAIL: string =
   (import.meta.env.VITE_ONCRIST_CONTACT_EMAIL ?? '').trim() ||
-  'contact@oncrist.app';
+  'contact@christlives.app';
 
 export function isValidHttpUrl(url: string): boolean {
   if (!url) return false;

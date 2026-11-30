@@ -18,7 +18,7 @@ export const OncristLogo: React.FC<OncristLogoProps> = ({
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       role="img"
-      aria-label="ONCRIST official logo"
+      aria-label="ChristLives official logo"
     >
       {/* Strong red adaptive icon base with subtle dark-red contrast rim */}
       <rect width="88" height="88" rx="22" fill="#D61F26" />
